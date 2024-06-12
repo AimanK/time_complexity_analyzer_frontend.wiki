@@ -8,5 +8,5 @@
 
 
 # Setup/Misc. Bug Work
-- `**your_github_username**/BIG-O-**short_description`
+- `**your_github_username**/BIG-O-**short_description**`
 - `Ex: aimank/BIG-O-add-aws`
